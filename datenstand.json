@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-11-23T15:26:34Z",
- "osm_stand": "2026-11-22T21:20:48Z",
+ "erstellt": "2026-11-30T15:57:49Z",
+ "osm_stand": "2026-11-29T21:21:19Z",
  "quelle": "Geofabrik austria-latest.osm.pbf, © OpenStreetMap-Mitwirkende (ODbL)",
  "bbox": "16.05,48.02,16.72,48.42",
  "anzahl_pois": 20781,
- "anzahl_linien": 12595
+ "anzahl_linien": 12757
 }
